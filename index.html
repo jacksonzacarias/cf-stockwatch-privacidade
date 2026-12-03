@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — CF Stockwatch Radar</title>
+<meta name="description" content="Política de privacidade da extensão CF Stockwatch Radar.">
+<style>
+  :root { --bg:#0d1013; --panel:#14181d; --line:#272e37; --txt:#e7edf3; --muted:#8b97a5; --accent:#d7ef2b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+    font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:28px; margin:0 0 4px; letter-spacing:.01em; }
+  h2 { font-size:19px; margin:34px 0 10px; }
+  .updated { color:var(--muted); font-size:14px; margin:0 0 24px; }
+  p, li { color:#d4dbe3; }
+  a { color:#28c7f7; }
+  strong { color:var(--txt); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:18px 0; }
+  .tick::before { content:"— "; color:var(--accent); }
+  footer { color:var(--muted); font-size:13px; margin-top:40px; border-top:1px solid var(--line); padding-top:16px; }
+  .accent { color:var(--accent); font-style:italic; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Política de Privacidade — CF Stockwatch Radar</h1>
+  <p class="updated">Última atualização: 03/12/2026</p>
+
+  <p>O CF Stockwatch Radar (“extensão”) é uma ferramenta que monitora a disponibilidade de estoque no
+  site oficial <strong>reserva.cfmoto.com.br</strong> e ajuda o usuário a reservar usando a própria conta.
+  Esta política explica quais dados a extensão trata.</p>
+
+  <h2>Dados que a extensão trata</h2>
+  <div class="card">
+    <p><strong>Ficam apenas no seu navegador (não saem do aparelho):</strong></p>
+    <ul>
+      <li>Suas preferências: modelos, lojas e cores acompanhadas, ritmo, aparência e sons.</li>
+      <li>O estado do radar e as reservas em acompanhamento.</li>
+      <li>A <strong>sessão da sua conta CFMOTO</strong>: a extensão lê somente a <strong>validade</strong>
+      da sessão, dentro do próprio site, para saber se você está logado.
+      <strong>O token de acesso da sua conta nunca é lido nem enviado para fora do navegador.</strong></li>
+    </ul>
+  </div>
+  <div class="card">
+    <p><strong>Enviados ao servidor do próprio produto (<code>cf-radar-api.fly.dev</code>), apenas para
+    licenciamento e funcionamento:</strong></p>
+    <ul>
+      <li>Sua <strong>chave de licença</strong> e um <strong>identificador do dispositivo</strong>, para
+      validar a licença e o limite de aparelhos.</li>
+      <li><strong>Metadados de reserva</strong>: identificadores (slugs) de modelo, loja e cor, código da
+      reserva e prazo — para aplicar as regras do seu plano e registrar o uso.</li>
+    </ul>
+  </div>
+
+  <h2>Dados que a extensão NÃO coleta</h2>
+  <p>A extensão <strong>não coleta e não envia</strong>: nome, e-mail, CPF, endereço, telefone, dados de
+  pagamento (o PIX é pago por você, direto no site), histórico de navegação, nem a senha ou o token da sua
+  conta CFMOTO.</p>
+
+  <h2>Uso e compartilhamento</h2>
+  <ul>
+    <li class="tick">Os dados são usados <strong>somente</strong> para validar a licença, aplicar as regras
+    do plano e fazer a extensão funcionar.</li>
+    <li class="tick"><strong>Não vendemos</strong> nem compartilhamos seus dados com terceiros.</li>
+    <li class="tick"><strong>Não usamos</strong> os dados para fins não relacionados, nem para avaliação de
+    crédito ou empréstimos.</li>
+  </ul>
+
+  <h2>Site de terceiros</h2>
+  <p>A extensão interage com o site <strong>reserva.cfmoto.com.br</strong>, que tem a própria política de
+  privacidade e não é controlado por nós. Este é um produto independente, <strong>sem vínculo com a
+  CFMOTO</strong>.</p>
+
+  <h2>Retenção e exclusão</h2>
+  <p>Os dados locais ficam no seu navegador e são apagados ao remover a extensão. Para excluir os dados de
+  licença/uso guardados no servidor, entre em contato pelo e-mail abaixo.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas sobre esta política: <strong>[preencha com o seu e-mail de contato]</strong>.</p>
+
+  <footer>
+    <p class="accent">Desenvolvido por Jk.</p>
+  </footer>
+</div>
+</body>
+</html>
